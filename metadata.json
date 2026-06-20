@@ -1,0 +1,10 @@
+{
+  "name": "QR Code Attendance System",
+  "description": "A secure offline QR Code Attendance system featuring university Teacher and Student roles, dynamic temporary QR sessions with 5-minute expiration, geofencing checks, and browser fingerprint proxy locks.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

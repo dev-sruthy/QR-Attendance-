@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom typography settings */
+  --letter-spacing-tight: -0.02em;
+
+  /* Redefining 'slate' to a cohesive, extremely premium Sand-to-Mocha Nude palette */
+  --color-slate-50: #FAF8F5;   /* Soft warm cream alabaster */
+  --color-slate-100: #F4EFE9;  /* Minimal oatmeal */
+  --color-slate-150: #EDE5DA;  /* Subtle sand base */
+  --color-slate-200: #E3D8C8;  /* Flat sand-beige */
+  --color-slate-250: #D8CBB6;  /* Deeper wheat border */
+  --color-slate-300: #C2AF94;  /* Muted camel */
+  --color-slate-350: #B19F83;  /* Soft driftwood */
+  --color-slate-400: #AF997E;  /* Dry earth */
+  --color-slate-500: #907D67;  /* Vintage taupe */
+  --color-slate-600: #746452;  /* Earthy soil/hazelnut */
+  --color-slate-700: #5B4F40;  /* Coffee bean gray-brown */
+  --color-slate-800: #41372C;  /* Warm roasted cocoa */
+  --color-slate-850: #2F271F;  /* Deep espresso skin */
+  --color-slate-900: #231E18;  /* True cacao/espresso */
+  --color-slate-950: #16130F;  /* Midnight dark chocolate */
+
+  /* Overwriting 'emerald' (Primary) with an exquisite Muted Caramel / Silk Almond tone */
+  --color-emerald-50: #FDFBF7;
+  --color-emerald-100: #FAF4E8;
+  --color-emerald-150: #F4EADA;
+  --color-emerald-200: #EAD9C3;
+  --color-emerald-300: #DEC4A3;
+  --color-emerald-400: #CCA87D;
+  --color-emerald-500: #AF8C60;  /* Main warm almond mark */
+  --color-emerald-600: #90724B;
+  --color-emerald-700: #745B3C;
+  --color-emerald-800: #59452D;
+  --color-emerald-900: #3D2E1F;
+  --color-emerald-950: #231A12;
+
+  /* Overwriting 'sky' (Secondary) with elegant Warm Clay-Terracotta tones */
+  --color-sky-50: #FBF8F6;
+  --color-sky-100: #F7F0EB;
+  --color-sky-150: #EEE0D5;
+  --color-sky-200: #E4CCA9;
+  --color-sky-300: #D2AF90;
+  --color-sky-400: #C39A78;
+  --color-sky-500: #A17F5E;      /* Rich dusty terracotta */
+  --color-sky-600: #86684C;
+  --color-sky-700: #6E553D;
+  --color-sky-800: #55412F;
+  --color-sky-900: #3D2E21;
+  --color-sky-950: #251B14;
+
+  /* Overwriting 'indigo' (Subtle detail / Accent) with Soft Creamy Latte & Taupe */
+  --color-indigo-50: #FAF9F6;
+  --color-indigo-100: #F4F0E8;
+  --color-indigo-150: #EAE3D5;
+  --color-indigo-200: #DFD6C2;
+  --color-indigo-300: #CABBA3;
+  --color-indigo-400: #B09E83;
+  --color-indigo-500: #8C7C66;    /* Soft taupe/latte signature button */
+  --color-indigo-600: #716452;
+  --color-indigo-700: #5B5041;
+  --color-indigo-800: #453D32;
+  --color-indigo-900: #2E2821;
+  --color-indigo-950: #1A1713;
+
+  /* Overwriting 'pink' with soft Rose-Latte Nacres */
+  --color-pink-50: #FAF5F0;
+  --color-pink-100: #F4EBE1;
+  --color-pink-150: #EADECE;
+  --color-pink-200: #E0CCB8;
+  --color-pink-300: #D1B49B;
+  --color-pink-400: #BE997D;
+  --color-pink-500: #A17A5E;
+  --color-pink-600: #86644B;
+  --color-pink-700: #6D503C;
+  --color-pink-800: #543D2E;
+  --color-pink-900: #3B2B20;
+  --color-pink-950: #221912;
+
+  /* Refining 'rose' to represent a stunning warm clay/porcelain rust rather than standard red */
+  --color-rose-50: #FAF4F2;
+  --color-rose-100: #F4E2DE;
+  --color-rose-200: #E4BCAE;
+  --color-rose-300: #D29785;
+  --color-rose-400: #C37660;
+  --color-rose-500: #A1513D;
+  --color-rose-600: #864230;
+  --color-rose-700: #6F3526;
+  --color-rose-800: #55281C;
+  --color-rose-900: #3D1B13;
+  --color-rose-950: #25100B;
+
+  /* Refining 'amber' to represent high-end Ochre/Sand Warning accents */
+  --color-amber-50: #FBF9F2;
+  --color-amber-100: #F4ECCF;
+  --color-amber-200: #E4D4A1;
+  --color-amber-300: #D1BC7B;
+  --color-amber-400: #BEA458;
+  --color-amber-500: #A18536;
+  --color-amber-600: #856C28;
+  --color-amber-700: #6C571E;
+  --color-amber-800: #534316;
+  --color-amber-900: #3B2E0E;
+  --color-amber-950: #221A06;
+
+  /* Slow layout rotation */
+  --animate-spin-slow: spin-slow 24s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom Sleek Interface Utility styles configured with nude colors */
+.sleek-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px -2px rgba(44, 38, 33, 0.03), 0 2px 8px -1px rgba(44, 38, 33, 0.02);
+  border: 1px solid #EDE5DA; /* Soft sand borders */
+}
+
+.qr-container {
+  background: linear-gradient(135deg, #453D32 0%, #1A1713 100%);
+  color: #FAF8F5;
+  border: 3px solid #E3D8C8;
+}
+
+.offline-badge {
+  background: #FAF4E8;
+  color: #90724B;
+  border: 1px solid #DEC4A3;
+}
+
+/* Scrollbar tweaks matching nude design */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #EAD9C3;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #AF8C60;
+}
